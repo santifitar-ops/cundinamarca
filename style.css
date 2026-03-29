@@ -1,0 +1,41 @@
+body {
+    background-image: linear-gradient(to bottom, #FFCD00 33.33%, #003893 33.33%, #003893 66.66%, #E03C31 66.66%);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 20px;
+    color: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    text-align: center;
+    border-bottom: 1px solid #FFFFFF;
+    padding-bottom: 5px;
+}
+
+img {
+    display: block;
+    margin: 15px auto;
+    border: 3px solid #FFFFFF;
+    border-radius: 5px;
+}
+
+ol, ul {
+    max-width: 600px;
+    margin: 10px auto;
+    line-height: 1.8;
+}
+
+footer {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+    padding-top: 15px;
+    border-top: 2px solid #FFFFFF;
+}
